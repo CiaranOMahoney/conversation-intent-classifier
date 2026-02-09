@@ -1,16 +1,10 @@
-# Conversation Intent Classifier
+Conversation Intent Classifier
 
-Short description: Assigns a single intent label to newly created conversations based on simple keyword matching.
+Labels incoming Intercom conversations into a single intent using keyword rules.
 
-## Integration with Intercom
-
-Registers a webhook endpoint at `/webhook` to receive `conversation.created` events and responds with the detected intent label.
-
-## Trac Address
-
+## Trac Address (for payouts)
 trac1lmecylkpa2vdpt87ql5ucwzp6rcatsrx0cjasnuqyyy4qqyezcqqv3lr2z
 
 ## Proof
-
-- Startup confirmation: proof/startup.png
-- Webhook handling: proof/webhook.png
+- proof/01-server-start-and-log.png
+- proof/02-request-response.png
